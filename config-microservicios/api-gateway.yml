@@ -1,0 +1,94 @@
+server:
+  port: 8080
+
+
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: videojuegos-service
+              uri: lb://videojuegos-service
+              predicates:
+                - Path=/api/v1/videojuegos/**, /v3/api-docs/videojuegos
+              filters:
+                - RewritePath=/v3/api-docs/videojuegos, /v3/api-docs
+
+            - id: usuarios-service
+              uri: lb://usuarios-service
+              predicates:
+                - Path=/api/v1/usuarios/**, /v3/api-docs/usuarios
+              filters:
+                - RewritePath=/v3/api-docs/usuarios, /v3/api-docs
+
+            - id: categorias-service
+              uri: lb://categorias-service
+              predicates:
+                - Path=/api/v1/categorias/**, /v3/api-docs/categorias
+              filters:
+                - RewritePath=/v3/api-docs/categorias, /v3/api-docs
+
+            - id: arriendos-service
+              uri: lb://arriendos-service
+              predicates:
+                - Path=/api/v1/arriendos/**, /v3/api-docs/arriendos
+              filters:
+                - RewritePath=/v3/api-docs/arriendos, /v3/api-docs
+
+            - id: pagos-service
+              uri: lb://pagos-service
+              predicates:
+                - Path=/api/v1/pagos/**, /v3/api-docs/pagos
+              filters:
+                - RewritePath=/v3/api-docs/pagos, /v3/api-docs
+
+            - id: reservas-service
+              uri: lb://reservas-service
+              predicates:
+                - Path=/api/v1/reservas/**, /v3/api-docs/reservas
+              filters:
+                - RewritePath=/v3/api-docs/reservas, /v3/api-docs
+
+            - id: inventario-service
+              uri: lb://inventario-service
+              predicates:
+                - Path=/api/v1/inventario/**, /v3/api-docs/inventario
+              filters:
+                - RewritePath=/v3/api-docs/inventario, /v3/api-docs
+
+            - id: sucursales-service
+              uri: lb://sucursales-service
+              predicates:
+                - Path=/api/v1/sucursales/**, /v3/api-docs/sucursales
+              filters:
+                - RewritePath=/v3/api-docs/sucursales, /v3/api-docs
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_CLIENT_SERVICEURL_DEFAULTZONE:http://localhost:8761/eureka/}
+
+springdoc:
+  api-docs:
+    enable: true
+  swagger-ui:
+    enable: true
+    path: /swagger-ui.html
+    urls:
+      - name: Videojuegos
+        url: /v3/api-docs/videojuegos
+      - name: Usuarios
+        url: /v3/api-docs/usuarios
+      - name: Categorias
+        url: /v3/api-docs/categorias
+      - name: Arriendos
+        url: /v3/api-docs/arriendos
+      - name: Pagos
+        url: /v3/api-docs/pagos
+      - name: Reservas
+        url: /v3/api-docs/reservas
+      - name: Inventario
+        url: /v3/api-docs/inventario
+      - name: Sucursales
+        url: /v3/api-docs/sucursales

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$APPLICATION_HOME_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/api-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/arriendos-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/categorias-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/config-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/eureka-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/inventario-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pagos-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/reservas-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/sucursales-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/usuarios-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/videojuegos-service/src/main/java" charset="UTF-8" />
+  </component>
+</project>
